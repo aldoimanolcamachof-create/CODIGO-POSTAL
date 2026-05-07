@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validación Código Postal</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: #eef2f3;
+            margin: 0;
+            padding: 0;
+        }
+
+        header{
+            background: #198754;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        main{
+            width: 80%;
+            max-width: 400px;
+            margin: 40px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+        }
+
+        label{
+            display: block;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        input{
+            width: 100%;
+            padding: 10px;
+        }
+
+        button{
+            margin-top: 20px;
+            width: 100%;
+            padding: 12px;
+            background: #198754;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background: #146c43;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Validación de Código Postal</h1>
+</header>
+
+<main>
+    <form>
+
+        <label for="cp">Código Postal:</label>
+
+        <input
+            type="text"
+            id="cp"
+            pattern="[0-9]{5}"
+            maxlength="5"
+            placeholder="Ejemplo: 95240"
+            required
+        >
+
+        <button type="submit">Validar</button>
+
+    </form>
+</main>
+
+</body>
+</html>
